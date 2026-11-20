@@ -30,7 +30,7 @@
                         $sql = "select id, imie, nazwisko from personel where status = '$rola';";
                         $wynik = mysqli_fetch_all(mysqli_query($polaczenie, $sql));
                         echo "<h1>wybrano opcje: $rola</h2>";
-                    } 
+                    
                 ?>
             <table>
                 <tr>
@@ -46,7 +46,7 @@
                             echo "<td>" . $osoba["1"] . "</td>";
                             echo "<td>" . $osoba["2"] . "</td>";
                             echo "</tr>";
-                        }
+                        } }
                         
                     ?>
             </table>
@@ -68,7 +68,11 @@
                 <button type="submit">dodaj zgloszenie</button>
             </form>
                 <?php
-                    // skrpyt3
+                    if (isset($_POST["id"])) {
+                        $id_zapytanie = $_POST["id"];
+                        $sql = "insert into rejestr (id_personel, id_pojazd, data) values ($id_zapytanie,14, now())";
+                        mysqli_query($polaczenie, $sql);
+                    }
                 ?>
         </section>
     </main>
