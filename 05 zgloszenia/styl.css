@@ -34,11 +34,16 @@ table, td {
 table {
     width: 85%;
     margin: auto;
-    border: solid;
+    border-collapse: collapse;
 }
 
-li {
+ol {
     text-decoration: none;
+}
+
+ul, li {
+    text-decoration: none;
+    list-style: none;
 }
 
 button {
