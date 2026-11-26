@@ -1,0 +1,27 @@
+* {
+    background-color: red;
+    color: yellow;
+}
+
+label:hover {
+    font-size: 400%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: overline, underline;
+    background-color: yellow;
+    color:cyan ;
+} 
+
+br {
+    background-color: black;
+}
+
+br:hover {
+    background-color: white;
+}
+
+p {
+    border-left: 200px dotted cyan;
+    border-right: 10px dotted cyan;
+    border-bottom: 20px dashed cyan;
+    border-top: 400px inset cyan;
+}

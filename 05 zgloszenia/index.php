@@ -32,7 +32,7 @@
                         echo "<h1>wybrano opcje: $rola</h2>";
                     
                 ?>
-            <table>
+                <table>
                 <tr>
                     <th>id</th>
                     <th>imie</th>

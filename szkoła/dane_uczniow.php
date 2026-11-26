@@ -18,6 +18,7 @@ echo "
     <a href='dane_uczniow.php' target='_blank'>dane uczniow</a> <br>
     <a href='5ti.php'> uczniowie klasy 5ti </a> <br>
     <a href='przedmiot_ilosc_klas.php'> przedmiot ilosc klas </a> <br>
+    <a href='ankieta.php'> ANKIETA!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! </a> <br>
     </nav>
     <main>
     <table>
