@@ -1,0 +1,13 @@
+SELECT id, imie, nazwisko FROM maturzysta WHERE szkola = "T3" order by nazwisko asc;
+
+
+SELECT przedmiot FROM arkusz GROUP BY przedmiot;
+
+
+SELECT min(rok), max(rok) FROM arkusz;
+
+
+SELECT id, avg(punkty) as wynik FROM wynik GROUP BY id ORDER BY avg(punkty) DESC LIMIT 1;
+
+
+SELECT rok, sesja, przedmiot, punkty FROM arkusz JOIN wynik ON arkusz.symbol = wynik.symbol WHERE wynik.maturzysta_id = 31;
