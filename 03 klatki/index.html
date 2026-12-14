@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pola figur</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <nav>
+            <h3>MENU</h3>
+            <ul>
+                <li><a href="index.html">prostokat i trojkat</a></li>
+                <li><a href="kolo.html">okrag i kolo</a></li>
+            </ul>
+        </nav>
+        <section>
+            <img src="1d.bmp" alt="figura" id="duzy">
+            <br>
+            <img src="1m.bmp" alt="wybierz trojkat" id="1d.bmp" onclick="skrypt1(this.id)" class="skrypt1">
+            <img src="2m.bmp" alt="wybierz prostoat" id="2d.bmp" onclick="skrypt1(this.id)" class="skrypt1">
+        </section>
+        <aside>
+            <h3>pole prostokata /  pole trojkata</h3> 
+            <label for="podstawa">bok prostokata / podstawa trojkata</label><br>
+            <input type="number" name="podstawa" id="podstawa"><br>
+            <label for="wysokosc">drugi bok prostokata / wysokosc trojkata</label><br>
+            <input type="number" name="wysokosc" id="wysokosc"><br>
+            <button onclick="skrypt2()">oblicz</button> <br>
+            <p id="wynik"></p>
+        </aside>
+    </main>
+    <footer>autor:MANGOMANGOAMNGO</footer>
+</body>
+<script>
+    function skrypt1(id) {
+        document.getElementById("duzy").src = id
+    }
+
+    function skrypt2() {
+        let figura = document.getElementById("duzy").src
+        let podstawa = document.getElementById("podstawa").value
+        let wysokosc = document.getElementById("wysokosc").value
+
+        if (figura.includes("1d.bmp")) {
+            document.getElementById("wynik").innerText = podstawa*wysokosc/2
+        } else {
+            document.getElementById("wynik").innerText = podstawa*wysokosc
+        }
+    }
+</script>
+</html>
