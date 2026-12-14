@@ -51,9 +51,16 @@ td {
 td:focus {
     background-color: seagreen;
 }
-td:visited {
+
+
+
+td:active {
     background-color: seagreen;
 }
+
+/* i tutaj mozna by dwojako interpretowac polecenie jako active (onbuttondown) albo focus albo visited albo coskolwiek innego debile z cke nie umieja jasno mowic */
+
+
 footer {
     clear: both;
 }
