@@ -1,0 +1,7 @@
+SELECT nazwa, potrzebne FROM gryTowarzyskie WHERE liczbaGraczy >4
+
+SELECT AVG(czasRozgrywki) AS "średnia w minutach" FROM gryTowarzyskie WHERE liczbaGraczy = 2
+
+
+
+SELECT nazwa FROM grytowarzyskie WHERE czasRozgrywki IN (SELECT MAX(czasRozgrywki) FROM grytowarzyskie);

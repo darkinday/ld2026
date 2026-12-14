@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gra</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <header>
+        <h1>Zagraj w kółko i krzyżyk</h1>
+    </header>
+    <main>
+        <section id="lewa">
+            <h2>Gra kółko</h2>
+        </section>
+        <section id="srodek">
+            <table>
+                <tr>
+                    <td>
+                        <img id="1" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="2" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="3" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img id="4" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="5" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="6" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img id="7" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="8" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                    <td>
+                        <img id="9" src="nic.png" onclick="skrypt(this.id)" alt="">
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section id="prawa">
+            <h2>gra krzyżyk</h2>
+        </section>
+    </main>
+    <footer>
+        <a href="https://pl.battleship-game.org/" target="_blank">Zargaj w statki</a>
+        <p>gre opracowal: MANGOMANGOMANGO</p>
+    </footer>
+</body>
+<script>
+    let runda = 1
+    let pola = []
+    function skrypt(id) {
+        if (pola.includes(id)) {
+
+        } else {
+            if (runda % 2 == 1) {
+                pola[id] = id
+                runda++
+                document.getElementById(id).src = "o.png"
+                console.log(pola)
+                document.getElementById("prawa").style.visibility = "visible"
+                document.getElementById("lewa").style.visibility = "hidden"
+
+            } else {
+                pola[id] = id
+                runda++
+                document.getElementById(id).src = "x.png"
+                console.log(pola)
+                document.getElementById("prawa").style.visibility = "hidden"
+                document.getElementById("lewa").style.visibility = "visible"
+        }
+        }
+
+    }
+</script>
+</html>
+
+
+<!-- 55min na wszystko poza 2 kwerendami i onlick w css -->

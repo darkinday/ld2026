@@ -1,0 +1,59 @@
+* {
+    font-family: 'Lucida Console', monospace;
+}
+body {
+    background-color: honeydew;
+    text-align: center;
+}
+
+header, footer {
+    padding: 20px;
+}
+
+#lewa, #prawa { 
+    background-color: palegreen;
+    width: 20%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 0px;
+    padding-right: 0px;
+    border-radius: 40px;
+    float: left;
+}
+
+#prawa {
+    visibility:hidden;
+    
+}
+
+#srodek {
+    width: 60%;
+    box-shadow: 0px 0px 10px darkgreen;
+    float: left;
+}
+
+img {
+    width: 80%;
+    margin: 10px;
+    cursor: pointer;
+}
+
+table {
+    width: 90%;
+    margin: 10px;
+    border-collapse: collapse;
+}
+
+td {
+    border: 3px solid seagreen;
+}
+
+td:focus {
+    background-color: seagreen;
+}
+td:visited {
+    background-color: seagreen;
+}
+footer {
+    clear: both;
+}
