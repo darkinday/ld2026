@@ -1,0 +1,39 @@
+* {
+    font-family: georgia, serif;
+
+}
+
+header, footer {
+    background-color: forestgreen;
+    text-align: center;
+    color: white;
+    padding: 2px;
+
+}
+
+nav {
+    background-color: darkkhaki;
+    height: 150px;
+    overflow: hidden;
+
+}
+
+aside, section {
+    background-color: khaki;
+    width: 50%;
+    height: 400px;
+    float: left;
+
+}
+
+aside img {
+    padding: 2px;
+    margin: 10px;
+    border: 2px solid forestgreen;
+    border-radius: 40px;
+}
+
+p {
+    font-size: 120%;
+    font-style: italic;
+}
