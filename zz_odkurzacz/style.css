@@ -1,0 +1,19 @@
+main {
+    border: 2px solid red;
+    width: 400px;
+    height: 400px;
+
+}
+
+section {
+    outline: 1px solid red;
+    width: 25%;
+    height: 25%;
+    float: left;
+
+}
+
+img {
+    height: 100%;
+    width: 100%;
+}
