@@ -1,0 +1,50 @@
+* {
+    font-family: "Comic Sans MS";
+    max-width: 800px;
+
+}
+
+
+html {
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-bottom:   8px;
+    border: 3px solid black;
+}
+
+
+header, nav {
+    background-color: gainsboro;
+    padding: 10px;
+    border: 2px solid gray;
+    
+}
+nav {
+    width: 150px;
+    height: 400px;
+    margin-right: 40px;
+    border-top: 0px;
+    float: left;
+
+}
+
+section {
+    float: left;
+}
+
+aside {
+    background-color: gainsboro;
+    padding: 10px;
+    border: 2px solid gray;
+    float: right;
+    margin-top: 30px;
+
+    font-size: 80%;
+    text-align: center;
+}
+
+img {
+    max-height: 200px;
+    
+}
+
