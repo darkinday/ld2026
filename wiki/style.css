@@ -23,11 +23,13 @@
     background-color: gainsboro;
     border: 2px solid gray;
     border-top: 0px;
+    
 }
 
 #container section {
     grid-area: section;
     padding-left: 30px;
+    padding-right: 30px;
     min-width: 0;
 }
 
@@ -38,7 +40,13 @@
     border-top: 0px;
     text-align: center;
     padding-top: 20px;
-    min-width: 0;   
+    min-width: 0;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+#container aside p {
+    margin: 6px;
 }
 
 img {

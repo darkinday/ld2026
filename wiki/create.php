@@ -22,7 +22,7 @@
                 <label for="aside_content">content of the right side panel</label> <br>
                 <textarea name="aside_content" id="aside_content" maxlength="70" rows="5" cols="20" required>type here ...</textarea> <br>
                 <label for="content">main content of the article</label> <br>
-                <textarea name="content" id="content" maxlength="500" rows="8" cols="90" required>type here ...</textarea> <br>
+                <textarea name="content" id="content" maxlength="10000" rows="8" cols="90" required>type here ...</textarea> <br>
                 <label for="img">photo</label> <br>
                 <input type="file" name="img" id="img" required> <hr>
 

@@ -29,7 +29,7 @@
                 <label for="aside_content">content of the right side panel</label> <br>
                 <textarea name="aside_content" id="aside_content" maxlength="200" rows="5" cols="20" required ><?php echo $result[2];?></textarea> <br>
                 <label for="content">main content of the article</label> <br>
-                <textarea name="content" id="content" maxlength="500" rows="10" cols="90" required ><?php echo $result[1];?></textarea> <br>
+                <textarea name="content" id="content" maxlength="10000" rows="10" cols="90" required ><?php echo $result[1];?></textarea> <br>
                 <label for="img">photo</label> <br>
                 <input type="file" name="img" id="img"> <hr>
 
@@ -56,7 +56,7 @@
             <h4>image present on the page</h4>
             <img src="img/<?php echo $result[3];?>" alt=""> <hr>
             <h4>formatting help</h4>
-            <p>aside content:</p>
+            <p>subjects:</p>
             <p>separate each information with a semicolon (;)</p>
             <p>hyperlink:</p>
             <p>use html &lt;a&gt; tag syntax</p>
