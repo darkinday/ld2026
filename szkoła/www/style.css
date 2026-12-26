@@ -1,0 +1,33 @@
+a, p, form, select, option, button {
+    color: red;
+    font-size: 400%;
+    border-top: 20px ridge red;
+    border-bottom: 30px ridge red;
+    border-left: 20px ridge red;
+    text-align: right;
+    padding-bottom: 10px;
+    text-shadow: 3px 6px 2px gold;
+    text-decoration: none;
+    filter: blur(4px);
+}
+
+table {
+    border: 15px solid gold;
+    margin: 30px;
+    filter: blur(2px);
+}
+* {
+    background-color: black;
+
+}
+*:hover {
+    background: url("baomeibao.gif");
+    background-size: contain;
+    transition: 3s;
+    filter: blur(0px);
+    transition: 4s;
+
+    filter: sepia();
+        filter:invert();
+
+}
